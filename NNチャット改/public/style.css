@@ -1,0 +1,41 @@
+body.container {
+  padding-top: 70px;
+  padding-bottom: 200px;
+}
+:root {
+  scroll-behavior: auto;
+}
+p.card-text {
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.latest-post {
+  animation: popIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-menu.show {
+  animation: dropdownFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    margin-top: -8px;
+  }
+  to {
+    opacity: 1;
+    margin-top: 0;
+  }
+}
